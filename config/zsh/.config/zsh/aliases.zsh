@@ -11,3 +11,6 @@ alias docker='podman'
 
 # ftp
 alias ftp='lftp'
+
+# fastfetch
+alias ff='fastfetch'

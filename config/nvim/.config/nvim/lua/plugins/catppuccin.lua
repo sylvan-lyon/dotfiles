@@ -49,7 +49,9 @@ return {
                 }
             end,
             auto_integrations = true,
-            default_integrations = true,
+            integrations = {
+                rainbow_delimiters = true, -- somehow auto integrations dosen't work well
+            }
         })
         vim.cmd([[colorscheme catppuccin-nvim]])
     end,

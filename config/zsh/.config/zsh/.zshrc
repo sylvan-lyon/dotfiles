@@ -49,3 +49,6 @@ local end_time=$(date +%s%N)
 export STARTUPTIME=$((end_time - begin_time))
 fastfetch
 unset STARTUPTIME
+
+# bun completions
+[ -s "/home/sylvan/.bun/_bun" ] && source "/home/sylvan/.bun/_bun"

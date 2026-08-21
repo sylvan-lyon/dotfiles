@@ -1,15 +1,17 @@
 binds {
-    // Audio & Brightness
-    XF86AudioRaiseVolume { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "volume" "increase"; }
-    XF86AudioLowerVolume { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "volume" "decrease"; }
-    XF86AudioMute { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "volume" "muteOutput"; }
-    XF86MonBrightnessUp { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "brightness" "increase"; }
-    XF86MonBrightnessDown { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "brightness" "decrease"; }
+    // Audio
+    XF86AudioRaiseVolume  { spawn "noctalia" "msg" "volume-up" "1"; }
+    XF86AudioLowerVolume  { spawn "noctalia" "msg" "volume-down" "1"; }
+    XF86AudioMute         { spawn "noctalia" "msg" "volume-mute"; }
+
+    // & Brightness
+    XF86MonBrightnessUp   { spawn "noctalia" "msg" "brightness-up"; }
+    XF86MonBrightnessDown { spawn "noctalia" "msg" "brightness-down"; }
 
     // Core Noctalia binds
-    Mod+Alt+Space { spawn-sh "qs -c noctalia-shell ipc call launcher toggle"; }
-    Mod+S hotkey-overlay-title="Open ControlCenter" { spawn-sh "qs -c noctalia-shell ipc call controlCenter toggle"; }
-    Mod+I hotkey-overlay-title="Open Settings"      { spawn-sh "qs -c noctalia-shell ipc call settings toggle"; }
-    Mod+X hotkey-overlay-title="Open SessionMenu"   { spawn-sh "qs -c noctalia-shell ipc call sessionMenu toggle"; }
-    Mod+V hotkey-overlay-title="Open Clipboard"     { spawn-sh "qs -c noctalia-shell ipc call launcher clipboard"; }
+    Mod+Alt+Space         { spawn "noctalia" "msg" "panel-open" "launcher"; }
+    Mod+S hotkey-overlay-title="Open ControlCenter" { spawn-sh "noctalia msg panel-open control-center"; }
+    Mod+I hotkey-overlay-title="Open Settings"      { spawn-sh "noctalia msg settings-toggle"; }
+    // Mod+X hotkey-overlay-title="Open SessionMenu"   { spawn-sh ""; }
+    // Mod+V hotkey-overlay-title="Open Clipboard"     { spawn-sh ""; }
 }

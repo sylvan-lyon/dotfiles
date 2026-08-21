@@ -7,6 +7,6 @@ background-opacity = 0.85
 background-blur = true
 
 theme = dark:Catppuccin Mocha,light:Catppuccin Latte
-window-theme = ghostty
+window-theme = system
 window-subtitle = false
 window-show-tab-bar = never

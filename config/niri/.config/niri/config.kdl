@@ -83,4 +83,4 @@ include "./windowrules.kdl"
 include "./noctalia/binds.kdl"
 include "./noctalia/blur.kdl"
 
-spawn-at-startup "qs" "-c" "noctalia-shell"
+spawn-at-startup "noctalia"
