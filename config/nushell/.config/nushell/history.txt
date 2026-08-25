@@ -1,0 +1,649 @@
+rm -rf dotfiles\
+z dot
+clear
+git remote -v
+cd ..
+z dot
+nvim deploy\windows.ps1
+git add .
+git commit -m "dep: fix windows deploy issue"
+git push
+ssh github.com
+clear
+nvim .ssh\config
+nvim
+ssh github.com
+nvim .ssh\config
+ssh node_1
+clear
+nvim .ssh
+clear
+ssh node_1
+nvim .ssh/config
+ssh node_2
+nvim .ssh/config
+ssh-keygen
+y
+ssh-keygen
+y
+nvim .ssh/config
+cd ..
+nvim .ssh/config
+echo .ssh/hadoop_id_rsa.pub
+cat ./.ssh/hadoop_id_rsa.pub
+ssh node_2
+nvim .ssh/config
+ssh node_2
+clear
+ssh node_1
+ssh node_2
+ssh node_1
+clear
+ssh node_1
+ssh node_1
+ssh node_2
+ssh node_1
+scp C:\Users\sylvan\Downloads\VMwareTools-10.3.21-14772444.tar.gz -P 10022 sylvan@localhost:/home/sylvan/Download
+scp C:\Users\sylvan\Downloads\VMwareTools-10.3.21-14772444.tar.gz -p 10022 sylvan@localhost:/home/sylvan/Download
+scp C:\Users\sylvan\Downloads\VMwareTools-10.3.21-14772444.tar.gz sylvan@localhost:/home/sylvan/Download -p 10022
+scp -p 10022 C:\Users\sylvan\Downloads\VMwareTools-10.3.21-14772444.tar.gz sylvan@localhost:/home/sylvan/Download -p 10022
+scp -P 10022 C:\Users\sylvan\Downloads\VMwareTools-10.3.21-14772444.tar.gz sylvan@localhost:/home/sylvan/Download -p 10022
+scp -P 10022 C:\Users\sylvan\Downloads\VMwareTools-10.3.21-14772444.tar.gz sylvan@localhost:/home/sylvan/Download
+pwsh
+ssh node_2
+ssh node_1
+ssh node_2
+scoop update -a
+exit
+z dot
+git pull
+fzf
+config nu
+z dot
+nvim config\
+nvim config\nushell\.config\nushell\config.nu
+clear
+fzf
+z wezterm
+nvim
+exit
+z wezterm
+y
+git status
+git log
+git pull
+exit
+nvim
+exit
+z wezterm
+z nvim
+nvim
+wezterm cli adjust-pane-size --help
+scoop list
+echo $env.PATH | rg wezterm
+echo $env.PATH
+exit
+nvim
+exit
+z wezterm
+echo $env.PATH | rg wezterm
+exit
+nvim
+z wezterm
+git add .
+z dot
+git add .
+git commit -m "feat(wezterm): add <prefix>+number to switch tabs"
+git push
+scoop search brush
+cargo install brush
+brush
+cargo uninstall brush
+clear
+exit
+nvim .ssh/config
+ssh localhost -P 10022
+pwsh
+exit
+fastfetch
+exiy
+exit
+scoop search coreutils
+scoop info uutils-coreutils
+scoop info uutils-coreutils-lean
+scoop install uutils-coreutils
+scoop install brush
+cargo install brush
+brush
+clear
+brush
+fzf --init nushell
+fzf --help
+fzf --nushell
+fzf --nu
+scoop install television
+mkdir ($nu.data-dir | path join "vendor/autoload")
+tv init nu | save -f ($nu.data-dir | path join "vendor/autoload/tv.nu")
+z nushell
+nvim
+tv update-channels
+scoop update -a
+scoop download clash-verge-rev
+scoop update -a
+sudo scoop update -a
+exit
+z nvim
+git status
+git reset --hard HEAD
+git status
+rm ../../../nushell/.config/nushell/vendor/autoload/tv.nu
+z nushell
+ls
+git status
+rm vendor/autoload/tv.nu
+git pull
+z nvim
+z back
+du
+y
+nvim
+exit
+scoop install codex
+codex
+scoop --help
+scoop cleanup
+scoop cleanup -a
+scoop update -a
+scoop remove zen-browser
+scoop remove zen
+scoop list | fzf
+exit
+time
+date
+date from-human
+date now
+exit
+config nu
+exit
+config nu
+z dot
+git statu
+git status
+git reset --hard HEAD
+git pull
+config nu
+exit
+config nu
+z back
+nvim
+ls -a
+exit
+config nu
+z dot
+git status
+exit
+scoop update -a
+z back
+nvim
+exit
+du -h
+du
+nvim
+exit
+nu -h
+config nu
+z nu
+nvim
+scoop update -a
+exit
+z dot
+git status
+git add .
+git commit -m "feat(nu): remove fastfetch on startup"
+git push
+scoop update -a
+scoop remove opencode
+scoop remove deepseek-tui codex
+scoop list
+scoop remove uutils-coreutils
+clear
+scoop list
+scoop remove ninja
+scoop remove cmake
+scoop remove llvm
+scoop cleanup -a
+clear
+scoop list
+scoop update -a
+starship explain
+z nvim
+nvim
+z dot
+git pull
+z nvim
+nvim
+z wezterm
+nvim
+exit
+echo $env.SHELL
+z wezterm
+nvim
+z wezterm
+nvim
+git add --all
+git commit -m "feat(wezterm): cross-platform configuration"
+git push
+scoop update -a
+scoop status
+scoop update -a
+scoop info powertoys
+exit
+z rust
+git status
+git reset --hard HEAD
+cd ..
+rm -rf rust-learn
+git clone github.com/sylvan/rust-data-structure.git
+git clone github.com/sylvan-lyon/rust-data-structure.git
+git clone git@github.com:sylvan-lyon/rust-data-structure.git
+cd Code
+mv rust-data-structure\ rust-learn
+z rust
+nvim
+cargo build
+rustup update
+rustup install nightly
+rustup update
+rustup +nightly component add rust-analyzer
+rustup override nightly
+rustup override set nightly
+exit
+rustup override unset
+nvim
+rustup override set nightly
+cargo build --workspace
+cargo install llvm
+scoop install llvm
+cargo build --workspace
+lld
+cargo build --workspace
+nvim
+lld
+lld-link
+llvm
+exit
+clang
+lld
+z rust
+nvim
+rustup override unset
+nvim 
+cargo build --workspace
+rustc --explain E0554
+cargo +nightly build --workspace
+rustup override set nightly
+nvim
+exit
+z rust
+git reset --hard HEAD
+nvim
+exit
+z rust
+nvim
+exit
+z nvim
+nvim
+exit
+fastfetch
+exit
+z rust
+cargo run floating_point
+cargo run --bin floating_point
+nvim
+exit
+scoop update -a
+exit
+z rust
+nvim
+exit
+z rust
+nvim
+exit
+scoop update -a
+z wezterm
+nvim
+exit
+z wezterm
+nvim
+exit
+z we
+nvim
+exit
+z wezterm
+nvim
+git add --all
+git commit -m "feat(wezterm): cross-platform configuration"
+git push
+scoop update -a
+scoop remove uv
+scoop list
+scoop remove --purge nvm
+scoop install fnm
+fnm install
+exit
+fnm install --lts
+node --version
+fnm use
+exit
+pwsh
+powershell
+exit
+z rust
+nvim
+git status
+git add --all
+git commit -m "typo: `Recursive` misspelt in `Resursive`"
+git push
+exit
+ls
+ls -a
+inotify
+exit
+scoop update -a
+z nvim
+nvim
+z dot
+git pull
+z wezterm
+nvim
+git add --all
+git commit -m "feat(wezterm): better cross-platform UI"
+git push
+exigt
+exit
+scoop update -a
+scoop status
+scoop update
+exit
+z rust
+cargo run --bin cache_miss
+nvim
+git add --all
+git commit -m "feat(cache): added cache miss examples"
+git push
+exit
+exi
+exit
+scoop update
+fastfetch --version
+exit
+scoop update
+exit
+scoop update
+fastfetch --version
+fastfetch
+exit
+z nvim
+git staut
+git status
+git reset --hard HEAD
+git pull
+z nvim
+nvim
+exit
+scoop update
+exit
+scoop update
+exit
+scoop update
+nvim
+exit
+scoop update
+ls .ssh
+cat .ssh/github_id_rsa.pub
+ls
+ls .ssh
+ssh-keygen -t ed25519
+cat .ssh/id_ed25519.pub
+cd Code
+git clone git@codehub.devcloud.cn-north-4.huaweicloud.com:f647169312d042d9b507d57bf0877c34/hexagon.git
+ls
+cd hexagon
+clear
+nvim
+git add README.md
+git commit -m "readme: added readme"
+git push
+clear
+scoop update
+wsl
+wsl --install -d Ubuntu-22.04
+wsl --set-default Ubuntu-22.04
+wsl
+scoop update
+exit
+wsl --list
+wsl --unregister fedora
+wsl --list --online
+wsl --install FedoraLinux-44
+wsl --list
+wsl --set-default FedoraLinux-44
+wsl
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.vhdx --vhs
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.vhdx --vhd
+wsl --shutdown
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.vhdx --vhd
+wsl --set-default FedoraLinux-44
+wsl
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.vhdx --vhd
+wsl --shutdown
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.vhdx --vhd
+wsl
+wsl --shutdown
+wsl --list
+wsl --unregister Ubuntu-22.04
+wsl --list
+wsl
+wsl --shutdown
+wsl
+wsl --shutdown
+wsl
+wsl --unregister FedoraLinux-44
+wsl --import FedoraLinux-44 C:\Users\sylvan\wsl C:\Users\sylvan\Downloads\fedora.vhdx --vhd
+wsl
+wsl --shutdown
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.vhdx --vhd
+wsl --shutdown
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.vhdx --vhd
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.tar.gz
+wsl
+wsl --shutdown
+ls
+scoop update
+scoop update -a
+scoop remove --purge television
+exit
+ip
+ipconfig
+exit
+curl -X POST localhost:10086/api/v1/users/register -d '{"email": "a@b.com", "password": "123456"}' -H 'Content-Type: application/json'
+wsl
+curl -X POST localhost:10086/api/v1/users/register -d '{"email": "a@b.com", "password": "123456"}' -H 'Content-Type: application/json'
+curl -X POST localhost:10086/api/v1/users/register -d '{"email": "a@b.com","password": "123456"}' -H 'Content-Type: application/json'
+curl -X POST localhost:10086/api/v1/users/register -d '{"email":"a@b.com","password":"123456"}' -H 'Content-Type: application/json'
+exit
+scoop update -a
+wsl ~
+BASE="http://localhost:44678/api/v1/users"
+exit
+exit
+wsl
+exit
+wsl
+wsl
+wsl --shutdown
+netstat -ano | findstr "9001"
+wsl
+wsl
+wsl --shutdown
+curl http://localhost:44678/api/v1/users/1
+curl http://localhost:44678/api/v1/users/1 -I
+curl http://localhost:44678/api/v1/users -I
+curl http://localhost:44678/health/user-svc -I
+scoop update -a
+wsl
+ipconfig
+ping 10.31.01
+ping 10.31.0.1
+ipconfig
+wsl
+scoop install rust-stakeholder
+cargo install --git https://github.com/giacomo-b/rust-stakeholder.git
+rust-stakeholder
+wsl
+rust-stakeholder
+exit
+ls
+exit
+scoop update -a
+curl https://i.pinimg.com/736x/d6/31/0f/d6310f311b6a14bed2b6c63baffa653b.jpg
+curl https://i.pinimg.com/736x/d6/31/0f/d6310f311b6a14bed2b6c63baffa653b.jpg | chafa
+curl https://i.pinimg.com/736x/d6/31/0f/d6310f311b6a14bed2b6c63baffa653b.jpg | save ~/Download/wtf.jpg
+curl https://i.pinimg.com/736x/d6/31/0f/d6310f311b6a14bed2b6c63baffa653b.jpg | save C:\Users\sylvan\Download\wtf.jpg
+curl https://i.pinimg.com/736x/d6/31/0f/d6310f311b6a14bed2b6c63baffa653b.jpg | save C:\Users\sylvan\Downloads\wtf.jpg
+wsl
+wsl --shutdown
+wsl
+wsl --export FedoraLinux-44 C:\Users\sylvan\Downloads\fedora.tar.gz
+wsl --unregister FedoraLinux-44
+wsl --import FedoraLinux-44 C:\Users\sylvan\wsl C:\Users\sylvan\Downloads\fedora.tar.gz
+wsl
+wsl --unregister FedoraLinux-44
+scoop install search java
+scoop search java
+scoop search temurin
+scoop install temurin21-jre
+exit
+scoop --help
+scoop update -a
+cd Documents
+mv `你好,新蒸程！V1.5.9(2).exe` `整合包.zip`
+exit
+scoop update -a
+exit
+fastfetch
+config nu
+clear
+fastfetch
+exit
+nvim
+exit
+nvim
+exit
+scoop update -a
+exit
+scoop install openjdk-25
+scoop search openjdk
+scoop install openjdk25
+scoop list | rg
+scoop list | rg java
+scoop remove temurin-lts-jdk
+scoop remove temurin21-jre
+scoop install openjdk21
+$nu.startup-time
+exit
+scoop update -a
+nvim
+exit
+scoop update -a
+exit
+nvim
+exit
+scoop remove clash-verge-rev
+sudo scoop remove clash-verge-rev
+scoop remove clash-verge-rev --purge
+scoop list
+nvim
+clcear
+clear
+fastfetch
+exit
+scoop update -a
+fastfetch
+clear
+exit
+wezterm --version
+clear
+exit
+rustup update
+exit
+scoop update -a
+nvim
+exit
+nvim
+exit
+scoop update -a
+exit
+z config
+nvnim
+nvim
+clear
+ls
+cd fastfetch\
+nvim
+clear
+exit
+scoop update -a
+y
+exit
+y
+ya pkg update
+ya pkg upgrade
+y
+ya pkg list
+ya pkg --help
+ya pkg delete --help
+ya pkg delete
+ya pkg list
+ya pkg delete  yazi-rs/plugins:git
+y
+ya pkg delete  yazi-rs/plugins:git
+ya pkg add yazi-rs/plugins:git
+y
+cd Code
+git clone git@gitee.com:cc-oh/internship-at-nwpu.git
+cd internship-at-nwpu\
+ls
+cd policeAgent
+ls
+cat README.md
+cd backend
+code ..
+python -m venv .venv
+.venv/Scripts/activate
+scoop update =a
+pip install -r requirements.txt
+nvim ../README.md
+nvim .vent
+nvim .venv
+nvim .evn
+nvim .env
+scoop update -a
+.venv/Scripts/activate
+cd backend
+.venv/Scripts/activate
+python scripts\setup_db.py
+cd ../frontend
+npm install
+fnm
+fnm ls
+fnm use
+pwsh
+fnm env
+z dot
+git pull
+git staut
+git status
+git reset --hard HEAD
+git pull
+exit

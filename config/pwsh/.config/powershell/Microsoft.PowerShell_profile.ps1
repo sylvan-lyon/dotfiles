@@ -3,12 +3,15 @@
 # Cross-platform PowerShell 7+ profile
 # ============================================================
 
+# --------- Readline keybind --------
+Set-PSReadLineOption -EditMode Emacs
+
 # -------- Prompt (Starship) --------
 $ENV:STARSHIP_CONFIG = "$HOME\.config\starship.toml"
-Invoke-Expression (&starship init powershell --print-full-init)
+Invoke-Expression (&starship init powershell)
 
 # -------- Directory Jumping (Zoxide) --------
-Invoke-Expression (&zoxide init powershell --print-full-init)
+Invoke-Expression (& { (zoxide init powershell | Out-String) })
 
 # -------- FZF --------
 $ENV:FZF_DEFAULT_OPTS = @"
