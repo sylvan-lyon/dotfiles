@@ -1,14 +1,22 @@
-window-rule {
-  background-effect {
-    blur true
-    xray false
-  }
-}
+/*
+  Noctalia
+  Disable xray on all our surfaces so it looks more realistic.
+  Noctalia publishes blur regions automatically when ext-background-effects is available.
+*/
+// layer-rule {
+//     match namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
+//     background-effect {
+//         xray false
+//         blur true
+//     }
+// }
 
+/* Enable blur on noctalia's window switcher and disable xray. */
 layer-rule {
-    match namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
-        background-effect {
-        // xray false
+    match namespace="noctalia-window-switcher"
+    opacity 0.9
+    background-effect {
+        xray false
         blur true
     }
 }
@@ -21,6 +29,7 @@ window-rule {
     default-window-height { fixed 920; }
 }
 
+// Copied from https://docs.noctalia.dev/noctalia/compositor-settings/niri/ wallpaper option2.
 // Place the regular wallpaper on the backdrop.
 layer-rule {
     match namespace="^noctalia-wallpaper"

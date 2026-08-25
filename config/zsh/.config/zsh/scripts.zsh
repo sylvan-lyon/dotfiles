@@ -17,6 +17,38 @@ function fpath() {
     echo -e ${FPATH//:/\\n}
 }
 
+# config
+function config() {
+    [[ -z $1 ]] && echo "usage: config <name> [-f]" && return 0
+
+    # keep cd - history quietly
+    cd - &> /dev/null && local prev_path=$(pwd)
+    cd - &> /dev/null && local now_path=$(pwd)
+
+    local config_path="${XDG_CONFIG_HOME:-$HOME/.config}/${1}"
+    # mkdir if not present
+    if [[ ! -d $config_path ]]; then
+        if [[ $2 == "-f" ]]; then
+            mkdir $config_path
+        else
+            echo "no target found, use \`-f\` to force create" && return 2
+        fi
+    fi
+    # cd into config home and open editor
+    cd $config_path
+    $EDITOR
+
+    # resume it
+    cd $prev_path && cd $now_path
+}
+
+# lazy load conda
+function conda() {
+    unset conda
+    source /opt/miniconda3/bin/activate 2> /dev/null
+    conda $@
+}
+
 # 代理管理
 function proxy() {
     case "$1" in

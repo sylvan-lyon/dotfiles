@@ -18,7 +18,7 @@ animations {
     }
 
     window-movement {
-        spring damping-ratio=0.75 stiffness=323 epsilon=0.0001
+        spring damping-ratio=0.75 stiffness=900 epsilon=0.0001
     }
 
     window-resize {

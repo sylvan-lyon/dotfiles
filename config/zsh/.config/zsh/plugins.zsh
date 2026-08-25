@@ -1,7 +1,8 @@
-ZPLUGIN_DIR=$XDG_DATA_HOME/zsh/plugins
+# plugin home
+ZPLUGIN_HOME=$XDG_DATA_HOME/zsh/plugins
 
 zplugin_install() {
-    local plugin_path="${ZPLUGIN_DIR}/${1}"
+    local plugin_path="${ZPLUGIN_HOME}/${1}"
     if [[ ! -d $plugin_path ]]; then
         mkdir -p $plugin_path
         echo "Installing ${1} ..."
@@ -11,7 +12,7 @@ zplugin_install() {
 }
 
 zplugin_load() {
-    local plugin_entry="${ZPLUGIN_DIR}/${1}/${1:t}.plugin.zsh"
+    local plugin_entry="${ZPLUGIN_HOME}/${1}/${1:t}.plugin.zsh"
     if [[ ! -f ${plugin_entry} ]]; then
         zplugin_install $1 || return 1;
     fi
@@ -19,7 +20,7 @@ zplugin_load() {
 }
 
 zplugin_update() {
-    for plugin in "$ZPLUGIN_DIR"/*/*; do
+    for plugin in "$ZPLUGIN_HOME"/*/*; do
         echo "Updating ${plugin:t2}..."
         git -C "$plugin" pull --ff-only
     done
@@ -27,7 +28,7 @@ zplugin_update() {
 
 zplugin_remove() {
     for plugin_spec in $*; do
-        local plugin_path="${ZPLUGIN_DIR}/${plugin_spec}"
+        local plugin_path="${ZPLUGIN_HOME}/${plugin_spec}"
         if [[ ! -d $plugin_path ]]; then
             echo "${plugin_spec} is not installed, so nothing happened"
         else
@@ -36,13 +37,14 @@ zplugin_remove() {
     done
 }
 
+# plugin manifest
 zplugin_load zdharma-continuum/fast-syntax-highlighting
 zplugin_load zsh-users/zsh-completions
 zplugin_load zsh-users/zsh-autosuggestions
+zplugin_load Aloxaf/fzf-tab
 
 # completion
 autoload -Uz compinit && compinit
-zplugin_load Aloxaf/fzf-tab
 
 # fzf-tab configuration
 zstyle ':fzf-tab:*' use-fzf-default-opts yes

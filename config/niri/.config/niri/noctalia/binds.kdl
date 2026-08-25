@@ -12,6 +12,6 @@ binds {
     Mod+Alt+Space         { spawn "noctalia" "msg" "panel-open" "launcher"; }
     Mod+S hotkey-overlay-title="Open ControlCenter" { spawn-sh "noctalia msg panel-open control-center"; }
     Mod+I hotkey-overlay-title="Open Settings"      { spawn-sh "noctalia msg settings-toggle"; }
-    // Mod+X hotkey-overlay-title="Open SessionMenu"   { spawn-sh ""; }
-    // Mod+V hotkey-overlay-title="Open Clipboard"     { spawn-sh ""; }
+
+    Alt+Tab { spawn "noctalia" "msg" "window-switcher"; }
 }

@@ -20,11 +20,12 @@ input {
 
 output "eDP-1" {
     mode "3200x2000@165.001"
-    scale 1.75
+    scale 1.67
     position x=0 y=0
 }
 
 overview {
+    zoom 0.67
     workspace-shadow {
         off
     }
@@ -46,6 +47,7 @@ environment {
 
 hotkey-overlay {
     skip-at-startup
+    hide-not-bound
 }
 
 prefer-no-csd
@@ -63,16 +65,13 @@ recent-windows {
         padding 10
     }
 
+    // overridden by ./noctalia/binds.kdl
     binds {
-        Alt+Tab         { next-window scope="output"; }
-        Alt+Shift+Tab   { previous-window scope="output"; }
-        Alt+grave       { next-window filter="app-id"; }
-        Alt+Shift+grave { previous-window filter="app-id"; }
+        // Alt+Tab         { next-window scope="output"; }
+        // Alt+Shift+Tab   { previous-window scope="output"; }
+        // Alt+grave       { next-window filter="app-id"; }
+        // Alt+Shift+grave { previous-window filter="app-id"; }
     }
-}
-
-cursor {
-    xcursor-theme "Moga-Black"
 }
 
 include "./animations.kdl"

@@ -3,10 +3,15 @@ cursor-style = block
 cursor-style-blink = true
 mouse-hide-while-typing = true
 
-background-opacity = 0.85
+background-opacity = 0.7
 background-blur = true
 
 theme = dark:Catppuccin Mocha,light:Catppuccin Latte
 window-theme = system
 window-subtitle = false
 window-show-tab-bar = never
+
+# startup optimization for linux
+quit-after-last-window-closed = false
+
+window-padding-balance = true
