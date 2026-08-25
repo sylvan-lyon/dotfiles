@@ -5,14 +5,24 @@ M.apply_to = function(config)
     ------------------ 设置字体 ---------------------
     local regular_sized_font = {
         { family = "Maple Mono NF CN",        weight = "Regular" },
+        { family = "Maple Mono",              weight = "Regular" },  -- Alternative name
         { family = "JetBrainsMono Nerd Font", weight = "Regular" },
-        { family = "consolas",                weight = "Regular" },
+        { family = "JetBrains Mono",          weight = "Regular" },  -- Homebrew name
+        { family = "Menlo",                   weight = "Regular" },  -- macOS
+        { family = "SF Mono",                 weight = "Regular" },  -- macOS
+        { family = "Cascadia Code",           weight = "Regular" },  -- Windows
+        { family = "Consolas",                weight = "Regular" },  -- Windows
     }
 
     local bold_sized_font = {
         { family = "Maple Mono NF CN",        weight = "Bold" },
+        { family = "Maple Mono",              weight = "Bold" },
         { family = "JetBrainsMono Nerd Font", weight = "Bold" },
-        { family = "consolas",                weight = "Bold" },
+        { family = "JetBrains Mono",          weight = "Bold" },
+        { family = "Menlo",                   weight = "Bold" },
+        { family = "SF Mono",                 weight = "Bold" },
+        { family = "Cascadia Code",           weight = "Bold" },
+        { family = "Consolas",                weight = "Bold" },
     }
 
     config.font = wezterm.font_with_fallback(regular_sized_font)
@@ -34,9 +44,12 @@ M.apply_to = function(config)
     config.color_scheme = 'custom_catppuccin'
 
     -------------------- 窗口样式 --------------------
-    if not require("utils").is_windows() then
+    local utils = require("utils")
+    if utils.is_linux() then
         config.window_decorations = "NONE"
-    else
+    elseif utils.is_macos() then
+        config.window_decorations = "RESIZE" -- macOS needs title bar for window management
+    elseif utils.is_windows() then
         config.window_decorations = "RESIZE"
     end
 
@@ -67,7 +80,7 @@ M.apply_to = function(config)
     config.cursor_blink_ease_out = "EaseOut"
     config.cursor_blink_rate = 618
 
-    if not require("utils").is_windows() then
+    if utils.is_linux() or utils.is_macos() then
         config.window_background_opacity = 0.85
     end
 end

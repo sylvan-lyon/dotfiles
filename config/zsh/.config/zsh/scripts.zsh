@@ -42,14 +42,30 @@ function config() {
     cd $prev_path && cd $now_path
 }
 
-# lazy load conda
+# lazy load conda (cross-platform)
 function conda() {
     unset conda
-    source /opt/miniconda3/bin/activate 2> /dev/null
-    conda $@
+    local conda_activate
+    for candidate in \
+        /opt/miniconda3/bin/activate \
+        "$HOME/miniconda3/bin/activate" \
+        "$HOME/anaconda3/bin/activate" \
+        "/opt/homebrew/anaconda3/bin/activate"; do
+        [[ -f "$candidate" ]] && { conda_activate="$candidate"; break; }
+    done
+    if [[ -z "$conda_activate" ]] && command -v conda >/dev/null 2>&1; then
+        conda_activate="$(dirname "$(dirname "$(which conda)")")/bin/activate"
+    fi
+    if [[ -n "$conda_activate" ]]; then
+        source "$conda_activate" 2>/dev/null
+    else
+        echo "conda not found" >&2
+        return 1
+    fi
+    conda "$@"
 }
 
-# 代理管理
+# proxy tool
 function proxy() {
     case "$1" in
         on)
@@ -76,5 +92,7 @@ function proxy() {
     esac
 }
 
-# proxy on by default
-proxy on > /dev/null 2>&1
+# proxy on by default (Linux only)
+if [[ "$(uname)" == "Linux" ]]; then
+    proxy on > /dev/null 2>&1
+fi

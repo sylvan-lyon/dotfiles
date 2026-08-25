@@ -6,8 +6,10 @@ alias tree='eza --tree'
 # bat
 alias cat='bat --plain'
 
-# docker
-alias docker='podman'
+# docker (podman is Linux-only)
+if [[ "$(uname)" == "Linux" ]]; then
+    alias docker='podman'
+fi
 
 # ftp
 alias ftp='lftp'

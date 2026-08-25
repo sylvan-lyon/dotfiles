@@ -5,7 +5,6 @@ local default_enabled = {
     "lua_ls",
     "jsonls",
     "tombi",
-    "nushell",
     "markdown_oxide",
     "clangd",
     "bashls",

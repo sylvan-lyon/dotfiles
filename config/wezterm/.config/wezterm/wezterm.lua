@@ -6,7 +6,7 @@ local config = wezterm.config_builder()
 
 ------------ 设置默认的启动shell ----------------
 if require("utils").is_windows() then
-    config.default_prog = { "nu" }
+    config.default_prog = { "pwsh" }
     config.wsl_domains = domains.wsl_domains
     wezterm.on("gui-startup", function(cmd)
         local screen = wezterm.gui.screens().active

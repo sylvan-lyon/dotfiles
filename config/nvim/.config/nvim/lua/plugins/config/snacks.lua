@@ -195,7 +195,7 @@ local terminal = {
         position = "float",
         border = "rounded",
     },
-    shell = require("utils").is_windows and "nu.exe" or nil,
+    shell = require("utils").is_windows and "pwsh.exe" or nil,
 }
 
 local toggle = {

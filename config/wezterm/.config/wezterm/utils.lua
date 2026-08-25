@@ -12,5 +12,13 @@ return {
 
     is_windows = function ()
         return require("wezterm").target_triple:find("windows") and true or false
-    end
+    end,
+
+    is_linux = function ()
+        return require("wezterm").target_triple:find("linux") and true or false
+    end,
+
+    is_macos = function ()
+        return require("wezterm").target_triple:find("apple") and true or false
+    end,
 }

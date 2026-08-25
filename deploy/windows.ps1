@@ -66,10 +66,10 @@ $Configs = @(
     Target = "$env:APPDATA\ghostty"
   },
   @{
-    Name   = "nushell"
-    Source = "$DotfilesRoot\config\nushell\.config\nushell"
-    Xdg    = "$XDG_CONFIG_HOME\nushell"
-    Target = "$env:APPDATA\nushell"
+    Name   = "pwsh"
+    Source = "$DotfilesRoot\config\pwsh\.config\powershell"
+    Xdg    = "$XDG_CONFIG_HOME\powershell"
+    Target = "$HOME\Documents\PowerShell"
   },
   @{
     Name   = "nvim"

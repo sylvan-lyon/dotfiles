@@ -9,19 +9,22 @@ vscode = [
   { run = 'code "%s1"', block = false, orphan = true, desc = "Open with VSCode" }
 ]
 
-# 解压缩
+# 解压缩 (Yazi has built-in archive extraction; override for custom behavior)
 extract = [
-  { run = 'nu C:/Users/sylvan/.config/nushell/scripts/smart-extract.nu "%s1"', block = false, orphan = false, desc = "Smart extract archived file", for = "windows" },
+  { run = '7z x "%s1"', block = false, orphan = false, desc = "Extract with 7z", for = "windows" },
+  { run = '7z x "%s1"', block = false, orphan = false, desc = "Extract with 7z", for = "unix" },
 ]
 
 # 压缩到 tar.gz 格式
 compress_tgz = [
-  { run = "nu C:/Users/sylvan/.config/nushell/scripts/smart-archive.nu tar.gz %s", block = false, orphan = false, desc = "Smart compress in .tar.gz file", for = "windows" }
+  { run = '7z a -ttar "%s.tar" "%s" && 7z a -tgzip "%s.tar.gz" "%s.tar" && del "%s.tar"', block = false, orphan = false, desc = "Compress to .tar.gz with 7z", for = "windows" },
+  { run = 'tar -czf "%s.tar.gz" "%s"', block = false, orphan = false, desc = "Compress to .tar.gz", for = "unix" },
 ]
 
 # 压缩到 zip 格式
 compress_zip = [
-  { run = "nu C:/Users/sylvan/.config/nushell/scripts/smart-archive.nu zip %s", block = false, orphan = false, desc = "Smart compress in .zip file", for = "windows" }
+  { run = '7z a -tzip "%s.zip" "%s"', block = false, orphan = false, desc = "Compress to .zip with 7z", for = "windows" },
+  { run = 'zip -r "%s.zip" "%s"', block = false, orphan = false, desc = "Compress to .zip", for = "unix" },
 ]
 
 # 系统默认应用打开
@@ -40,7 +43,6 @@ explorer = [
 rules = [
   # 文本文件使用 vim 默认打开
   { url = "*.toml", use = ["nvim", "vscode", "open", "explorer"] },
-  { url = "*.nu", use = ["nvim", "vscode", "open", "explorer"] },
   { url = "*.lua", use = ["nvim", "vscode", "open", "explorer"] },
   { mime = "text/*", use = ["nvim", "vscode", "open", "explorer"] },
 
@@ -67,13 +69,11 @@ rules = [
 ]
 
 [[plugin.prepend_fetchers]]
-# id    = "git" # Remove if Yazi > v26.1.22
 url   = "*"
 run   = "git"
 group = "git"
 
 [[plugin.prepend_fetchers]]
-# id    = "git" # Remove if Yazi > v26.1.22
 url   = "*/"
 run   = "git"
 group = "git"
