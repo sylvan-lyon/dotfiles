@@ -74,22 +74,6 @@ window-rule {
     open-floating true
 }
 
-window-rule {
-    match app-id=r#"steam"#
-    open-floating true
-}
-
-// SPlayer 桌面歌词 ( 最好的 linux 网易云客户端！ )
-window-rule {
-    match title="SPlayer - 桌面歌词" app-id="SPlayer"
-    open-floating true
-    open-focused false
-    default-floating-position x=0 y=0 relative-to="bottom"
-    focus-ring { off; }
-    border { off; }
-}
-
-
 // SPlayer Next 桌面歌词
 window-rule {
     match title="SPlayer-Next - Desktop Lyric" app-id="top.imsyy.splayer_next"
