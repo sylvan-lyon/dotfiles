@@ -1,5 +1,6 @@
 ---@type snacks.animate.Config
 local animate = {
+    enabled = false,
     duration = 20,
     easing = "inOutCirc"
 }
@@ -116,7 +117,7 @@ local indent = {
         only_scope = false,
         only_current = false,
     },
-    animate = { easing = "inOutCirc" },
+    animate = { easing = "inOutCirc", enabled = false },
     scope = {
         enabled = true,
         char = "┆",
@@ -184,7 +185,7 @@ local scratch = {
 
 ---@type snacks.scroll.Config
 local scroll = {
-    enabled = true,
+    enabled = false,
     animate = { easing = "inOutCirc" },
     animate_repeat = {},
 }

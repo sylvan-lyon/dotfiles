@@ -88,3 +88,14 @@ window-rule {
     focus-ring { off; }
     border { off; }
 }
+
+
+// SPlayer Next 桌面歌词
+window-rule {
+    match title="SPlayer-Next - Desktop Lyric" app-id="top.imsyy.splayer_next"
+    open-floating true
+    open-focused false
+    default-floating-position x=0 y=0 relative-to="bottom"
+    focus-ring { off; }
+    border { off; }
+}

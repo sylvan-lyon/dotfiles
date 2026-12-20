@@ -41,7 +41,7 @@
             "color": {
                 "border": "cyan",
                 "elapsed": "green",
-                "total": "white"
+                "total": "dim_white"
             }
         }
     },
@@ -66,13 +66,6 @@
         },
         "break",
         {
-            "type": "command",
-            "key": "Startup",
-            "text": "bash -c 'awk \"BEGIN { printf \\\"%.2fms\\\", $STARTUPTIME / 1000000 }\"'",
-            "format": "{result}",
-            "keyColor": "blue"
-        },
-        {
             "type": "shell",
             "key": "Shell",
             "format": "{pretty-name<12} {#dim_cyan}pid: {pid<5}  version: {version}{#}",
@@ -89,13 +82,13 @@
             "type": "packages",
             "key": "Packages",
             "keyColor": "green",
-            "outputColor": "light_white"
+            "outputColor": "default"
         },
         {
             "type": "localip",
             "key": "Local IP",
-            "keyColor": "green",
-            "outputColor": "light_white"
+            "format": "{#underline_default}{ipv4}{#} {#underline_blue}{ipv6}{#} {#cyan}{ifname}{#} {#yellow}{mac}{#}",
+            "keyColor": "green"
         },
         "break",
         {

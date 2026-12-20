@@ -16,7 +16,7 @@ setopt AUTOCD
 
 # fzf 颜色主题
 export FZF_DEFAULT_OPTS=" \
-    --color=bg+:#1e1e2e,spinner:#585b70,hl:#eba0ac \
+    --color=bg+:#11111B,spinner:#585b70,hl:#eba0ac \
     --color=fg:#a6adc8,header:#cba6f7,info:#89b4fa,pointer:#a6e3a1 \
     --color=marker:#b4befe,fg+:#cdd6f4,prompt:#cba6f7,hl+:#f38ba8 \
     --color=selected-bg:#11111B \
